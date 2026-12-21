@@ -1,4 +1,8 @@
-# fedfraud: code for "Blockchain-Enabled Adaptive Federated Learning with SHAP-Based Explainability for Financial Fraud Detection"
+# fedfraud
+
+Code and raw results for the paper **"Blockchain-Enabled Adaptive Federated Learning Framework with SHAP-Based Explainability for Financial Fraud Detection"** (J. H. Muzamal et al.).
+
+> **Status: under peer review.** The paper has been submitted to a journal and is currently in the revision and peer-review stage. It has not yet been accepted or published. The code and results here correspond to the revised manuscript and may change in response to reviewer comments. Please do not treat the numbers as final published results until the paper is accepted.
 
 This repository reproduces every number, table and figure in Section 5 of the revised manuscript.
 
@@ -65,3 +69,13 @@ M = 3 validators with quorum 2. FedAdam server lr 0.03 and SCAFFOLD server lr 0.
 
 * The ledger and validators are simulated in one process; timings exclude network latency. Peer-validation time is measured sequentially and is an upper bound.
 * Results are deterministic for a given seed and thread count (`OMP_NUM_THREADS=1` is set by the runner).
+
+## Citation
+
+The paper is under review. Citation details will be added here once it is published. Until then, please cite this repository:
+
+```
+J. H. Muzamal et al., "Blockchain-Enabled Adaptive Federated Learning Framework with SHAP-Based
+Explainability for Financial Fraud Detection", manuscript under review, 2026.
+Code: https://github.com/JunaidMuzamal/fedfraud
+```
